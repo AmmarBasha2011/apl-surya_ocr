@@ -1,0 +1,20 @@
+{
+  "name": "surya_ocr",
+  "package": "surya-ocr",
+  "version": "1.0.0",
+  "title": "مكتبة surya_ocr للغة APL",
+  "description": "مكتبة surya للغة APL. كلمات عربية للغة APL تلف حزمة surya.",
+  "entry": "surya_ocr_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "surya-ocr"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "surya_ocr"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-surya_ocr"
+}
